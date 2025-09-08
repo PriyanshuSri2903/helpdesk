@@ -1,0 +1,84 @@
+2025-09-04 13:47:32,019 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 13:47:32,021 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:08:20,032 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:08:20,034 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:09:10,639 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:09:10,639 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:09:10,639 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:09:10,639 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:09:13,825 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:09:13,825 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:09:13,838 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:09:13,838 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:31:50,359 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:31:50,360 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:32:27,619 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:32:27,643 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:32:53,736 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:32:53,737 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:33:09,699 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:33:09,701 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:36:27,757 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:36:27,763 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:42:07,925 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:42:07,926 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:42:24,298 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:42:24,303 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:59:20,302 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'trend', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
+2025-09-04 14:59:20,306 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'dashboard_type': 'number_card', 'filters': {'period': '2025-08-05,2025-09-04', 'agent': None, 'team': None}, 'cmd': 'helpdesk.api.dashboard.get_dashboard_data'}
