@@ -1172,3 +1172,11 @@
 2025-09-04 15:46:06,157 Cleaning registries for queue: home-f2-Desktop-frappe-bench:long
 2025-09-04 15:47:17,105 Worker dc770e248dee4da4b7b9c410ec76e037 [PID 20766]: warm shut down requested
 2025-09-04 15:47:17,105 Unsubscribing from channel rq:pubsub:dc770e248dee4da4b7b9c410ec76e037
+2025-09-08 17:59:43,129 Worker rq:worker:431d1e81d56f4b6f9cff0978b13daa57 started with PID 8106, version 2.4.0
+2025-09-08 17:59:43,129 Subscribing to channel rq:pubsub:431d1e81d56f4b6f9cff0978b13daa57
+2025-09-08 17:59:43,130 *** Listening on home-f2-Desktop-frappe-bench:short, home-f2-Desktop-frappe-bench:default, home-f2-Desktop-frappe-bench:long...
+2025-09-08 17:59:43,132 Cleaning registries for queue: home-f2-Desktop-frappe-bench:short
+2025-09-08 17:59:43,133 Cleaning registries for queue: home-f2-Desktop-frappe-bench:default
+2025-09-08 17:59:43,135 Cleaning registries for queue: home-f2-Desktop-frappe-bench:long
+2025-09-08 18:00:02,635 Worker 431d1e81d56f4b6f9cff0978b13daa57 [PID 8106]: warm shut down requested
+2025-09-08 18:00:02,640 Unsubscribing from channel rq:pubsub:431d1e81d56f4b6f9cff0978b13daa57

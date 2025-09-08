@@ -22,3 +22,17 @@ Backup Summary for newsite.local at 2025-09-04 18:00:03.377071
 Config  : /home/f2/Desktop/frappe-bench/sites/newsite.local/private/backups/20250904_180002-newsite_local-site_config_backup.json 127.0B
 Database: /home/f2/Desktop/frappe-bench/sites/newsite.local/private/backups/20250904_180002-newsite_local-database.sql.gz 247.4KiB
 Backup for Site newsite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_b68c1d9ce4c724cf --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _b68c1d9ce4c724cf | /usr/bin/gzip >> ./mysite.local/private/backups/20250908_180002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-09-08 18:00:02.842773
+Config  : /home/f2/Desktop/frappe-bench/sites/mysite.local/private/backups/20250908_180002-mysite_local-site_config_backup.json 127.0B
+Database: /home/f2/Desktop/frappe-bench/sites/mysite.local/private/backups/20250908_180002-mysite_local-database.sql.gz 257.8KiB
+Backup for Site mysite.local has been successfully completed
+File ./newsite.local/private/backups/20250904_180002-newsite_local-site_config_backup.json is older than 24 hours
+File ./newsite.local/private/backups/20250904_180002-newsite_local-database.sql.gz is older than 24 hours
+set -o pipefail; /usr/bin/mariadb-dump --user=_0c70f0d72d15dc0e --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _0c70f0d72d15dc0e | /usr/bin/gzip >> ./newsite.local/private/backups/20250908_180002-newsite_local-database.sql.gz
+
+Backup Summary for newsite.local at 2025-09-08 18:00:03.239479
+Config  : /home/f2/Desktop/frappe-bench/sites/newsite.local/private/backups/20250908_180002-newsite_local-site_config_backup.json 127.0B
+Database: /home/f2/Desktop/frappe-bench/sites/newsite.local/private/backups/20250908_180002-newsite_local-database.sql.gz 247.6KiB
+Backup for Site newsite.local has been successfully completed
